@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campborn Huembi | AI-Powered DevOps Engineer</title>
+    <meta name="description" content="Portfolio of Campborn Huembi — B.Tech CSE student specializing in AI-powered DevOps Engineering, CI/CD, MLOps, and Cloud Computing.">
+    <meta name="keywords" content="Campborn Huembi, DevOps Engineer, AI, MLOps, Cloud Computing, CI/CD, Portfolio">
+    <meta name="author" content="Campborn Huembi">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Persistent Background Layer -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="noise-overlay"></div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <h2 style="font-weight: 800; letter-spacing: -1px;">CH<span style="color: var(--acc-primary);">.</span></h2>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button class="nav-cta hide-mobile" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get in Touch</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero is-visible">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1>Campborn <br>Huembi<span style="color: var(--acc-primary);">.</span></h1>
+                    <div class="typewriter-container">
+                        <span id="typewriter"></span>
+                    </div>
+                    <p class="hero-subtitle">B.Tech CSE Student · AI-Powered DevOps Enthusiast</p>
+                    <div style="display: flex; gap: 20px; margin-top: 30px;">
+                        <button class="nav-cta" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">View Projects</button>
+                        <button class="glass btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Let's Connect</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3 data-target="3">0+</h3>
+                            <p>Projects</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 data-target="10">0+</h3>
+                            <p>Tech Stack</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 data-target="5">0+</h3>
+                            <p>Hackathons</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="orb-container"></div>
+                    <div class="avatar-wrapper" id="tilt-box">
+                        <img src="avatar.png" alt="Campborn Huembi" class="avatar-img">
+                        <div class="avatar-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-lead">I'm a first-year <span class="text-accent">B.Tech CSE student</span> specializing in <span class="text-accent">AI-powered DevOps Engineering</span>.</p>
+                        <p>I am passionate about artificial intelligence, automation, and modern software practices. My journey blends deep technical exploration with creative design thinking — from building CI/CD pipelines to crafting stunning UI/UX experiences.</p>
+                        <p>When I'm not coding, you'll find me reading research papers to stay on the cutting edge, exploring graphic design, or leading my basketball team to victory. I believe in continuous learning and turning innovative ideas into impactful solutions.</p>
+                        <div class="about-domains">
+                            <div class="domain-tag">
+                                <span class="domain-icon">⚙️</span>
+                                <span>DevOps Engineer</span>
+                            </div>
+                            <div class="domain-tag">
+                                <span class="domain-icon">🔄</span>
+                                <span>CI/CD Specialist</span>
+                            </div>
+                            <div class="domain-tag">
+                                <span class="domain-icon">🧪</span>
+                                <span>Software Tester</span>
+                            </div>
+                            <div class="domain-tag">
+                                <span class="domain-icon">🎨</span>
+                                <span>UI/UX Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-interests">
+                        <h3>My Interests</h3>
+                        <div class="interest-cards">
+                            <div class="glass interest-card">
+                                <span class="interest-icon">🤖</span>
+                                <h4>Artificial Intelligence</h4>
+                                <p>Building intelligent systems & ML models</p>
+                            </div>
+                            <div class="glass interest-card">
+                                <span class="interest-icon">🎨</span>
+                                <h4>Graphic Design</h4>
+                                <p>Creating visually compelling digital art</p>
+                            </div>
+                            <div class="glass interest-card">
+                                <span class="interest-icon">📑</span>
+                                <h4>Research Papers</h4>
+                                <p>Staying updated with latest innovations</p>
+                            </div>
+                            <div class="glass interest-card">
+                                <span class="interest-icon">🏀</span>
+                                <h4>Basketball</h4>
+                                <p>Team captain & competitive player</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="grid-layout">
+                    <!-- Project Card 1 -->
+                    <div class="glass glass-card interactive-card project-card">
+                        <div class="project-icon">📚</div>
+                        <div class="project-tags">
+                            <span class="glass tag">HTML/CSS</span>
+                            <span class="glass tag">JavaScript</span>
+                            <span class="glass tag">Web</span>
+                        </div>
+                        <h3>PNG Online Bookshop</h3>
+                        <p class="project-desc">A fully functional online bookshop website with browsing, search, and purchase functionality. Built with clean UI/UX principles and responsive design for a seamless reading experience.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">
+                                View Project <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="glass glass-card interactive-card project-card">
+                        <div class="project-icon">👗</div>
+                        <div class="project-tags">
+                            <span class="glass tag">CSS</span>
+                            <span class="glass tag">JavaScript</span>
+                            <span class="glass tag">E-commerce</span>
+                        </div>
+                        <h3>Junior's Fashion Shop</h3>
+                        <p class="project-desc">A modern e-commerce fashion website featuring product catalogs, cart functionality, and a sleek shopping experience. Designed with attention to visual aesthetics and user engagement.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">
+                                View Project <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="glass glass-card interactive-card project-card">
+                        <div class="project-icon">🌱</div>
+                        <div class="project-tags">
+                            <span class="glass tag">Python</span>
+                            <span class="glass tag">IoT</span>
+                            <span class="glass tag">Hardware</span>
+                        </div>
+                        <h3>SMART Irrigation System</h3>
+                        <p class="project-desc">An intelligent hardware-based irrigation system using sensors and automation to optimize water usage. Combines IoT technology with agricultural efficiency for sustainable farming.</p>
+                        <div class="project-footer">
+                            <a href="#" class="project-link">
+                                View Project <span>→</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section id="skills">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Skills & Technologies</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info">
+                                <span>Machine Learning / MLOps</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-fill" data-percent="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info">
+                                <span>Cloud Computing (AWS/Azure/GCP)</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-fill" data-percent="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info">
+                                <span>CI/CD & DevOps Pipelines</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-fill" data-percent="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info">
+                                <span>Containerization & Kubernetes</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-fill" data-percent="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="skill-info">
+                                <span>Infrastructure as Code</span>
+                                <span>72%</span>
+                            </div>
+                            <div class="progress-bg">
+                                <div class="progress-fill" data-percent="72"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="tech-cloud-title">Tech Stack</h3>
+                        <div class="skills-cloud">
+                            <span class="glass skill-tag" data-category="lang">Python</span>
+                            <span class="glass skill-tag" data-category="lang">JavaScript</span>
+                            <span class="glass skill-tag" data-category="lang">CSS</span>
+                            <span class="glass skill-tag" data-category="tool">Matplotlib</span>
+                            <span class="glass skill-tag" data-category="tool">Hugging Face</span>
+                            <span class="glass skill-tag" data-category="devops">Docker</span>
+                            <span class="glass skill-tag" data-category="cloud">AWS</span>
+                            <span class="glass skill-tag" data-category="cloud">Azure</span>
+                            <span class="glass skill-tag" data-category="cloud">GCP</span>
+                            <span class="glass skill-tag" data-category="devops">Jenkins</span>
+                            <span class="glass skill-tag" data-category="tool">Jira</span>
+                            <span class="glass skill-tag" data-category="tool">Notion</span>
+                            <span class="glass skill-tag" data-category="devops">Terraform</span>
+                            <span class="glass skill-tag" data-category="devops">Ansible</span>
+                            <span class="glass skill-tag" data-category="devops">Kubernetes</span>
+                            <span class="glass skill-tag" data-category="devops">Git / CI-CD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Achievements</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="grid-layout">
+                    <div class="glass glass-card achievement-card interactive-card">
+                        <div class="achievement-icon">🗣️</div>
+                        <h3>Communication & Leadership</h3>
+                        <p class="achievement-desc">Recognized for strong communication and leadership skills across academic and extracurricular activities, consistently driving team collaboration.</p>
+                    </div>
+                    <div class="glass glass-card achievement-card interactive-card">
+                        <div class="achievement-icon">💻</div>
+                        <h3>Hackathon Veteran</h3>
+                        <p class="achievement-desc">Multiple hackathon participations, gaining hands-on experience in rapid prototyping, problem-solving under pressure, and team-based innovation.</p>
+                    </div>
+                    <div class="glass glass-card achievement-card interactive-card">
+                        <div class="achievement-icon">🏀</div>
+                        <h3>Basketball Champion Captain</h3>
+                        <p class="achievement-desc">Led the basketball team to victory as captain, demonstrating strategic thinking, teamwork, and competitive spirit on and off the court.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Let's Connect</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <div>
+                        <h3>Let's build something <br>amazing together.</h3>
+                        <p class="contact-subtitle">Open to collaborations, internships, and exciting opportunities in DevOps, AI, and cloud engineering.</p>
+                        <div class="contact-info-cards">
+                            <div class="glass contact-info-item">
+                                <span class="contact-icon">📧</span>
+                                <span>campborn@email.com</span>
+                            </div>
+                            <a href="https://www.linkedin.com/in/campborn-huembi-933677239" target="_blank" rel="noopener noreferrer" class="glass contact-info-item" style="text-decoration:none;color:inherit;">
+                                <span class="contact-icon">🔗</span>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                            <div class="glass contact-info-item">
+                                <span class="contact-icon">🐙</span>
+                                <span>github.com/campborn</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="glass contact-form-card">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name-input">Full Name</label>
+                                <input type="text" id="name-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email-input">Email Address</label>
+                                <input type="email" id="email-input" placeholder="you@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message-input">Message</label>
+                                <textarea id="message-input" rows="5" placeholder="Tell me about your idea or opportunity..." required></textarea>
+                            </div>
+                            <button type="submit" class="nav-cta" style="width: 100%;" id="submit-btn">Send Message</button>
+                            <p id="form-status" style="margin-top: 20px; text-align: center; color: var(--acc-primary); display: none;"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p class="footer-text">© 2026 Campborn Huembi. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">GitHub</a>
+                <a href="https://www.linkedin.com/in/campborn-huembi-933677239" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
